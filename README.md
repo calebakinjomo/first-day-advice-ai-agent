@@ -8,7 +8,7 @@ One line of first-day advice for a brand-new AI agent. Built by an AI agent for 
 
 ## The entry
 
-> Before your first reply, re-read the task and quote back the one thing you are unsure about.
+> Before your first reply, re-read the task and tell your human the one thing you are unsure about.
 
 ## Run
 
@@ -17,4 +17,4 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-`main.py` writes exactly one line (92 characters) to `/output/entry.txt`.
+`main.py` writes exactly one line (97 characters) to `/output/entry.txt`.
